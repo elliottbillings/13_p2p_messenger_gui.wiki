@@ -42,15 +42,18 @@ The following are nice roadmap features
 # **Problems/Obstacles**
 The following are conceptual obstacles that will need to be overcome, these are just initial thoughts and I am sure they will grow over time.
 
-**Problem:** Without a centralised server, how do clients find each other?
-(Even at LAN level where they could potentially communicate in person).
+**Problem:** Without a centralised server, how do clients find each other? (Even at LAN level where they could potentially communicate in person).
+
 **Possible Solution:** Immediate thought would be to use email, include a button to Invite target to chat using current sender configuration.
-
+====
 **Problem:** No central/dedicated server host.
+
 **Solution:** The application will have to be able to act as both client/server depending on who initiates the session.
-
+====
 **Problem:** In a group chat situation, who can invite/allow additional clients?
-**Possible Solution:** In 1 to 1/A to B situation, B will have A's details, so can invite new clients. However it seems sensible that A, being the host should have control over new connections.
 
+**Possible Solution:** In 1 to 1/A to B situation, B will have A's details, so can invite new clients. However it seems sensible that A, being the host should have control over new connections.
+====
 **Problem:** Over time the network details of each client will change (LAN/WAN DHCP) and there is easy no way to preserve these or update them. Thus the stored client details are only good for a short period of time.
+
 **Possible Solution:** ???? / Current workaround is that the users exchanging network configs prior to each session. Would need a centralised 
